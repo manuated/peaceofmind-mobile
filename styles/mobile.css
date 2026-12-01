@@ -4,6 +4,13 @@
    Usa esclusivamente i CSS custom token di tokens.css
    ========================================================= */
 
+:root {
+  --font-sans: var(--font-family);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: var(--shadow-soft);
+  --danger: #dc2626;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;

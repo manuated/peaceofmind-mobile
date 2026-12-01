@@ -90,10 +90,10 @@ export const MobileStore = {
   _applyLoadedVault(data) {
     if (data?.settings && typeof data.settings === 'object') {
       this.settings = { ...createDefaultSettings(), ...data.settings };
-      applySettingsToDOM(this.settings);
+      applySettingsToDOM({ ...this.settings, zoomLevel: 1.0 });
       this._updateMetaThemeColor();
     } else {
-      applySettingsToDOM(this.settings);
+      applySettingsToDOM({ ...this.settings, zoomLevel: 1.0 });
       this._updateMetaThemeColor();
     }
 
@@ -444,7 +444,7 @@ export const MobileStore = {
   },
 
   saveSettings(reason = 'settings') {
-    applySettingsToDOM(this.settings);
+    applySettingsToDOM({ ...this.settings, zoomLevel: 1.0 });
     this._updateMetaThemeColor();
     this._scheduleSave('settings.json', () => this.settings, 300);
     this.notify(reason);

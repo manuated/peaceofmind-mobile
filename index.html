@@ -16,10 +16,20 @@
   <link rel="stylesheet" href="./styles/mobile.css" />
 </head>
 <body>
-  <div id="mobile-root" class="m-app"></div>
+  <div id="mobile-root" class="m-app">
+    <div style="padding:24px; font-family:system-ui,sans-serif; color:#48484E; font-size:14px;">Caricamento peaceofmind…</div>
+  </div>
   <div id="mobile-modal-layer"></div>
   <div id="mobile-toast-layer" class="m-toast-layer"></div>
 
+  <script>
+    window.addEventListener('error', function (e) {
+      var r = document.getElementById('mobile-root');
+      if (r && !r.querySelector('.m-header')) {
+        r.innerHTML = '<div style="padding:20px;font-family:system-ui,sans-serif;color:#18181B;"><b>Errore avvio app:</b><br/><pre style="white-space:pre-wrap;font-size:12px;color:#b91c1c;">' + (e.message || 'Errore sconosciuto') + '</pre></div>';
+      }
+    });
+  </script>
   <script type="module" src="./js/mobile/mobileApp.js"></script>
 </body>
 </html>
