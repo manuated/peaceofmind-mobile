@@ -1,0 +1,55 @@
+:root {
+  /* === Estetica Statica (Personalizzabile Live) === */
+  --bg-app: #F5F5F7;
+  --bg-sidebar: #EBEBED;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: rgba(255, 255, 255, 0.92);
+  --bg-subtle: rgba(24, 24, 27, 0.045);
+  --bg-hover: rgba(24, 24, 27, 0.072);
+  --bg-active: rgba(24, 24, 27, 0.11);
+
+  --fg-primary: #18181B;
+  --fg-secondary: #48484E;
+  --fg-muted: #86868B;
+  --fg-faint: #AEAEB2;
+
+  --accent: #18181B;
+  --accent-fg: #FAFAF9;
+  --accent-soft: rgba(24, 24, 27, 0.09);
+  --accent-bar: rgba(24, 24, 27, 0.85);
+  --accent-bar-done: rgba(24, 24, 27, 0.22);
+
+  --border-hairline: rgba(24, 24, 27, 0.09);
+  --border-strong: rgba(24, 24, 27, 0.18);
+  --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-popover: 0 14px 42px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --backdrop-blur: 16px;
+
+  /* === Tipografia e Geometria === */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "SF Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+  --base-font-size: 13.5px;
+  --density: 1;
+
+  --radius-base: 8px;
+  --radius-xs: calc(var(--radius-base) * 0.5);
+  --radius-sm: calc(var(--radius-base) * 0.75);
+  --radius-md: var(--radius-base);
+  --radius-lg: calc(var(--radius-base) * 1.4);
+  --radius-xl: calc(var(--radius-base) * 1.9);
+
+  /* === Animazioni (Personalizzabili Live) === */
+  --anim-duration: 240ms;
+  --anim-fast: calc(var(--anim-duration) * 0.6);
+  --anim-slow: calc(var(--anim-duration) * 1.35);
+  --anim-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --hover-translate: -1px;
+
+  /* === Clock Widget === */
+  --clock-size: 96px;
+}
+
+[data-motion="none"] * {
+  transition-duration: 0ms !important;
+  animation-duration: 0ms !important;
+}
