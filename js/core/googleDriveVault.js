@@ -101,7 +101,7 @@ export const GoogleDriveVault = {
   },
 
   setClientId(clientId) {
-    const clean = String(clientId || '').trim();
+    const clean = String(clientId || '').trim().replace(/^https?:\/\//i, '').trim();
     if (clean) {
       localStorage.setItem(LS_KEYS.CLIENT_ID, clean);
     } else {

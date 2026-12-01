@@ -1,5 +1,5 @@
 /* peaceofmind PWA Service Worker — offline shell cache, mai cache sulle chiamate API Google Drive */
-const CACHE_NAME = 'pom-mobile-v2.261201-fix1';
+const CACHE_NAME = 'pom-mobile-v2.261201-fix2';
 
 const APP_SHELL = [
   './',

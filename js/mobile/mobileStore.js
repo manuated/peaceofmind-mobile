@@ -407,7 +407,7 @@ export const MobileStore = {
 
     if (resolution === 'overwrite') {
       const payloadMap = {
-        'tasks.json': { version: 2, tasks: this.tasks },
+        'tasks.json': this.tasks,
         'tags.json': { version: 2, folders: this.tagFolders, tags: this.tags },
         'expenses.json': this.expenses,
         'notes.json': this.notes,
@@ -423,7 +423,7 @@ export const MobileStore = {
   },
 
   saveTasks(reason = 'tasks') {
-    this._scheduleSave('tasks.json', () => ({ version: 2, tasks: this.tasks }), 250);
+    this._scheduleSave('tasks.json', () => this.tasks, 250);
     this.notify(reason);
   },
 
